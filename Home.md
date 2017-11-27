@@ -1,3 +1,3 @@
 Welcome to the kodilla-course wiki!
 
-Java e-learning repository.
+This is my Java e-learning repository - heaps of good examples inside..
